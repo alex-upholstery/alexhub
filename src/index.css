@@ -230,7 +230,7 @@ p {
   display: block;
   width: 20px;
   height: 1.5px;
-  background: #fff;
+  background: var(--ink);
   position: relative;
 }
 .nav-toggle span::before {
