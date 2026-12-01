@@ -270,6 +270,15 @@ p {
   .nav-links li:first-child {
     border-top: none;
   }
+    .nav-links a {
+    display: block;
+    color: #f5efe8;
+  }
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: #fff;
+    border-color: #e0472b;
+  }
   .nav-toggle {
     display: block;
   }
