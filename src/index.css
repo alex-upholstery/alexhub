@@ -260,8 +260,9 @@ p {
     transition: max-height 0.25s ease;
   }
   .nav-links.open {
-    max-height: 420px;
-    padding: 8px 0;
+   max-height: 80vh;   
+  overflow-y: auto;   
+  padding: 8px 0;
   }
   .nav-links li {
     padding: 14px 24px;
